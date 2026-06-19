@@ -1,0 +1,16 @@
+<h1>Customers Missing Email</h1>
+
+<nav>
+  <%= link_to "All Customers", root_path %> |
+  <%= link_to "Alphabetized Customers", customers_alphabetized_path %>
+</nav>
+
+<% @customers.each do |customer| %>
+  <%= render "customer", customer: customer %>
+<% end %>
+<nav>
+  <%= link_to "All Customers", root_path %> |
+  <%= link_to "Alphabetized", customers_alphabetized_path %> |
+  <%= link_to "Missing Emails", customers_missing_email_path %> |
+  <%= link_to "Admin Dashboard", "/admin" %>
+</nav>

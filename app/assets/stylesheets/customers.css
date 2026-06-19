@@ -1,0 +1,27 @@
+.customer-card {
+  display: flex;
+  gap: 20px;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+.customer-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.customer-placeholder {
+  width: 150px;
+  height: 150px;
+  background: #ddd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.customer-info h2 {
+  margin-top: 0;
+}
